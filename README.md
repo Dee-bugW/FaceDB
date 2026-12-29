@@ -53,6 +53,51 @@ else:
     print("Unknown face")
 ```
 
+## Beginner Installation Instructions
+
+### Prerequisites
+Before installation, have these already installed:
+    - Python (recommended latest version)
+    - Git
+    - Visual Studio Code
+
+To verify:
+    python --version
+    git --version 
+
+### 1. Fork and Clone the Repository
+    Clone using:
+        git clone
+        https://github.com/YOUR_USER//FaceDB.git
+
+    To navigate:
+        cd FaceDB
+
+### 2. Create a Virtual Enviroment
+    Create a Python virtual enviroment through: 
+        python -m venv .venv
+
+### 3. Activate the Virtual Enviroment
+    In Powershell:
+        .\.venv\Scripts\Activate.ps1
+    To ByPass the error:
+        Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+    Then again:
+        .\.venv\Scripts\Activate.ps1
+
+### 4. Install Dependencies
+    Install required packages:
+        python -m pip install -r requirements.txt
+        python -m pip install -e .
+
+### 5. Explore the Project
+    Main folders:
+        facedb: involves main source code
+        test: project tests
+        docs: additional documentation  
+
+
+
 ## Advanced Usage
 
 You need to install pinecone first to use pinecone as the database backend.
